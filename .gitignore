@@ -173,21 +173,8 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 
-# Cursor  
-#  Cursor is an AI-powered code editor.`.cursorignore` specifies files/directories to 
-#  exclude from AI features like autocomplete and code analysis. Recommended for sensitive data
-#  refer to https://docs.cursor.com/context/ignore-files
-.cursorignore
-.cursorindexingignore
 # clipforage local state
 cache.db
-.playwright-mcp/
-.claude/worktrees/
-
-# local tooling
-.impeccable/
-.serena/
-.claude/settings.local.json
 
 # media output from manual runs
 *.mp4
